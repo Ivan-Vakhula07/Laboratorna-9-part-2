@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Title": "Guardians of Kyiv",
+        "FinalPrice": 170,
+        "Category": "ActionFilm",
+        "ExtraInfo": "Genre: Action"
+    },
+    {
+        "Title": "Ukraine's Heritage",
+        "FinalPrice": 100,
+        "Category": "HistoryDoc",
+        "ExtraInfo": "Topic: History, AvgRating: 4.0"
+    },
+    {
+        "Title": "Dnipro Avengers",
+        "FinalPrice": 200,
+        "Category": "ActionFilm",
+        "ExtraInfo": "Genre: Action"
+    },
+    {
+        "Title": "Carpathian Legends",
+        "FinalPrice": 90,
+        "Category": "HistoryDoc",
+        "ExtraInfo": "Topic: History, AvgRating: 4.0"
+    }
+]
